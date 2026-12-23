@@ -1,15 +1,16 @@
-# Tempwise — Temperature Converter
-An interactive converter for Celsius, Fahrenheit and Kelvin.
+# Verdant Landing Page
+A responsive concept landing page for an eco-conscious everyday essentials brand.
 
 ## Technology
-HTML5, CSS3 and Vanilla JavaScript.
+HTML5 and CSS3.
 
 ## Features
-- Numeric input and Celsius/Fahrenheit/Kelvin selector
-- Convert button and labelled output for all three units
-- Friendly messages for empty or invalid input
-- Absolute-zero validation
-- Clean, centred and responsive interface
+- Sticky navigation with three links
+- Hero headline, subheadline and call-to-action
+- Two distinct content sections plus product cards
+- Footer with contact/social placeholders
+- Consistent colour palette and readable typography
+- Responsive layout for mobile screens
 
 ## Run
-Open `index.html` in a browser. No build tools or external JavaScript libraries are required.
+Open `index.html` in a browser.
